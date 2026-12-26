@@ -22,7 +22,7 @@
 ## <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"> &nbsp;WHO AM I
 
 ```yaml
-name:
+name:HARI
 role: Data Engineer / Full-Stack Developer
 focus: ETL pipelines, dimensional modeling, LLM agents
 currently_building: agentic workflows that talk to data
@@ -32,7 +32,7 @@ fun_fact: I make Kafka topics and dashboards equally happy
 ```
 
 <div align="center">
-  <a href="https://github.com/YOURUSERNAME">
+  <a href="https://github.com/Hhs7304">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/YOURUSERNAME">
