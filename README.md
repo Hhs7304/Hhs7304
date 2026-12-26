@@ -6,7 +6,7 @@
 
 <div align="center">
 
-# HI, I'M <NAME HERE>
+# HI, I'M Hari <NAME HERE>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00D9FF&center=true&vCenter=true&random=false&width=650&lines=Data+Engineer+%7C+Analytics+Builder;Full-Stack+Developer;AI+%26+Agentic+Workflow+Engineer;Turning+Raw+Data+Into+Decisions" alt="Typing SVG" />
 
