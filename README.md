@@ -1,135 +1,154 @@
+<!-- ============================================================ -->
+<!--  REPLACE EVERY "YOURUSERNAME" WITH YOUR REAL GITHUB USERNAME -->
+<!-- ============================================================ -->
+
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" width="100%" />
+
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,50:A371F7,100:FF7B72&height=180&section=header&text=Hey%20there!%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20%7C%20Data%20%7C%20AI%20Engineering&descSize=16&descAlignY=60" alt="Header" />
+# HI, I'M <NAME HERE>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=700&color=58A6FF&center=true&vCenter=true&multiline=true&width=700&height=80&lines=Building+scalable+APIs+%26+data+platforms;Shipping+AI+agents+%26+ML+pipelines;Python+%7C+TypeScript+%7C+Cloud+%7C+LLMs" alt="Typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00D9FF&center=true&vCenter=true&random=false&width=650&lines=Data+Engineer+%7C+Analytics+Builder;Full-Stack+Developer;AI+%26+Agentic+Workflow+Engineer;Turning+Raw+Data+Into+Decisions" alt="Typing SVG" />
 
-  <br />
-
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20views&color=58A6FF&style=for-the-badge" alt="Views" />
-  <img src="https://img.shields.io/github/followers/YOUR_USERNAME?style=for-the-badge&logo=github&label=Followers&color=A371F7" alt="Followers" />
+<img src="https://user-images.githubusercontent.com/74038190/225813708-98435907-e040-4b1b-be26-91c0f2a37bee.gif" width="600" alt="banner" />
 
 </div>
 
 ---
 
-## 🚀 About Me
+<!-- WAVE DIVIDER -->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
-Full-stack + data + AI engineer. I design APIs, cloud data platforms, and agentic LLM workflows — from FastAPI services and Kafka pipelines to Snowflake/dbt models and production ML.
+## <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"> &nbsp;WHO AM I
 
-- 🔭 Building scalable backends, ETL/ELT, and AI agents  
-- 🌱 Deep into LangChain, semantic search, and MLOps  
-- 💬 Ask me about Python, React, FastAPI, Snowflake, dbt, Docker, AWS  
-- ⚡ Fun fact: I care as much about clean dimensional models as clean UI  
-
----
-
-## 🛠️ Languages & Full Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,js,ts,react,fastapi,nodejs,postgres,sqlite&perline=9" alt="Languages & Full Stack" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/REST%20APIs-FF6C37?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs" />
-</p>
-
----
-
-## ☁️ Platform & Cloud
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,kafka,git,github,aws,linux&perline=6" alt="Platform & Cloud" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Docker%20Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Compose" />
-  <img src="https://img.shields.io/badge/AWS%20S3-FF9900?style=for-the-badge&logo=amazons3&logoColor=white" alt="AWS S3" />
-  <img src="https://img.shields.io/badge/Oracle%20OCI-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="OCI" />
-</p>
-
----
-
-## 📊 Data & Analytics
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,sqlite,postgres&perline=3" alt="Data base" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white" alt="Snowflake" />
-  <img src="https://img.shields.io/badge/dbt%20Core-FF694B?style=for-the-badge&logo=dbt&logoColor=white" alt="dbt" />
-  <img src="https://img.shields.io/badge/ETL%20%2F%20ELT-6F42C1?style=for-the-badge&logo=databricks&logoColor=white" alt="ETL" />
-  <img src="https://img.shields.io/badge/Dimensional%20Modeling-0E75B6?style=for-the-badge&logo=dbt&logoColor=white" alt="Dimensional Modeling" />
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
-  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-</p>
-
----
-
-## 🤖 AI & Engineering
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,sklearn,tensorflow,pytorch,anaconda&perline=5" alt="AI" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code" />
-  <img src="https://img.shields.io/badge/ChatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
-  <img src="https://img.shields.io/badge/Anthropic%20API-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/Agentic%20Workflows-A371F7?style=for-the-badge&logo=openai&logoColor=white" alt="Agents" />
-  <img src="https://img.shields.io/badge/LLMs-58A6FF?style=for-the-badge&logo=huggingface&logoColor=white" alt="LLMs" />
-  <img src="https://img.shields.io/badge/Semantic%20Search-FF7B72?style=for-the-badge&logo=elasticsearch&logoColor=white" alt="Semantic Search" />
-  <img src="https://img.shields.io/badge/XGBoost-E85D04?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="XGBoost" />
-  <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLflow" />
-  <img src="https://img.shields.io/badge/Automated%20Testing-2ea44f?style=for-the-badge&logo=pytest&logoColor=white" alt="Testing" />
-  <img src="https://img.shields.io/badge/Performance%20Optimization-F78166?style=for-the-badge&logo=speedtest&logoColor=white" alt="Perf" />
-</p>
-
----
-
-## 📈 GitHub Stats
+```yaml
+name:
+role: Data Engineer / Full-Stack Developer
+focus: ETL pipelines, dimensional modeling, LLM agents
+currently_building: agentic workflows that talk to data
+databases: [Snowflake, SQLite, Postgres]
+cloud: [AWS, OCI]
+fun_fact: I make Kafka topics and dashboards equally happy
+```
 
 <div align="center">
-
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=A371F7&text_color=c9d1d9" alt="Stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=c9d1d9" alt="Top Langs" />
-
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.demolab.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=A371F7&currStreakLabel=58A6FF" alt="Streak" />
+  <a href="https://github.com/YOURUSERNAME">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/YOURUSERNAME">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
 </div>
 
 ---
 
-## 🐍 Contribution Snake
+## &nbsp;TECH STACK
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="Snake" />
-</div>
 
-> Optional: add [Platane/snk](https://github.com/Platane/snk) GitHub Action so this snake animates from your real contributions.
-
----
-
-## 📬 Connect
-
-<p align="center">
-  <a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+### Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,js,ts,sql&theme=dark" />
 </p>
 
+### Backend & Frameworks
+<p>
+  <img src="https://skillicons.dev/icons?i=react,fastapi,nodejs,express&theme=dark" />
+</p>
+
+### Cloud, DevOps & Data Platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,aws,gcp,git,github,linux,nginx,redis&theme=dark" />
+</p>
+
+### Custom Badges (tools skillicons doesn't cover)
+<p>
+  <img src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" />
+  <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white" />
+  <img src="https://img.shields.io/badge/dbt-FF694A?style=for-the-badge&logo=dbt&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
+</p>
+
+</div>
+
 ---
+
+## &nbsp;AI & DATA ENGINEERING
+
+<div align="center">
+  <img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/Anthropic_API-181717?style=for-the-badge&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/Agentic_Workflows-00D9FF?style=for-the-badge&logo=arrows&logoColor=white" />
+  <img src="https://img.shields.io/badge/Semantic_Search-FF6F00?style=for-the-badge&logo=semanticscholar&logoColor=white" />
+  <img src="https://img.shields.io/badge/XGBoost-EB5E1D?style=for-the-badge&logo=xgboost&logoColor=white" />
+  <img src="https://img.shields.io/badge/scikit_learn-F89939?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+</div>
+
+<br>
+
+| Data Engineering | AI & ML | Delivery |
+|---|---|---|
+| ETL / ELT pipelines (dbt Core) | LLM apps & RAG | Automated testing |
+| Dimensional modeling | Agentic workflows & tool use | Performance optimization |
+| Kafka streaming | Semantic search & embeddings | MLflow experiment tracking |
+| Snowflake warehousing | XGBoost / scikit-learn modeling | Docker / containerized deploys |
+
+---
+
+## &nbsp;WHAT I DO — THE PIPELINE VIEW
+
+```mermaid
+flowchart LR
+    A[(Raw Data)] -->|Kafka / ETL| B[Transform\nwith dbt + pandas]
+    B --> C[(Snowflake\nWarehouse)]
+    C --> D[Power BI\nDashboards]
+    C --> E[RAG +\nAgentic LLMs]
+    E --> F[Automated\nInsights]
+    D --> F
+```
+
+---
+
+## &nbsp;GITHUB STATS
+
+<div align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=YOURUSERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&ring_color=00D9FF" alt="GitHub stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOURUSERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&langs_count=8" alt="Top languages" />
+</div>
+
+<br>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=YOURUSERNAME&locale=en&hide_border=true&background=0D1117&ring=00D9FF&stroke=00D9FF&fire=FF6F00&currstreak_num=FFFFFF&sidebars=0D1117&dates=7582A6" alt="GitHub streak" width="60%" />
+</div>
+
+<br>
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=YOURUSERNAME&theme=discord&no-frame=true&no-bg=true&column=7&margin-w=8" alt="Trophies" width="90%" />
+</div>
+
+---
+
+## &nbsp;GET IN TOUCH
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,50:A371F7,100:FF7B72&height=100&section=footer" alt="Footer" />
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOURUSERNAME)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:you@example.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOURUSERNAME)
 
-  <p><strong>Thanks for stopping by — let's build something sharp.</strong></p>
+<img src="https://komarev.com/ghpvc/?username=YOURUSERNAME&color=00D9FF&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
 
+</div>
+
+<div align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-56eaa531-996b-471d-9a1b-94fdc4d6bd39.gif" width="600" alt="footer" />
 </div>
